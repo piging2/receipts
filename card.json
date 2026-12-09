@@ -5,11 +5,16 @@
   "claim": "every number carries a receipt or says pending. the build fails on a stale receipt.",
   "endpoint": null,
   "endpoint_state": "pending",
-  "signing_key_fingerprint": null,
-  "signing_key_state": "pending",
+  "signing_key_fingerprint": "sha256:569401f6ea1eb708153fa509f0430a5ad04573f86547a5b43bbf2ccfd737810e",
+  "signing_key_state": "minted at PING Core (Ed25519); private key in Core custody",
   "conformance_badge_state": "pending",
   "capabilities": [
-    { "id": "counts.read", "state": "pending" }
+    {
+      "id": "counts.read",
+      "state": "pending"
+    }
   ],
-  "repo": "https://github.com/piging2/ledger"
+  "repo": "https://github.com/piging2/ledger",
+  "signature": null,
+  "signature_state": "pending: cards sign at PING Core until the signing service stands"
 }
