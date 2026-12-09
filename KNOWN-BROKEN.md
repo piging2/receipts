@@ -46,3 +46,4 @@ open.
 | conformance suite, its own repo, second language | 2026-12-09 | review 2026-12-16 | open |
 | harness gates H3, H6, H7, H8 and the H4 path leg | 2026-12-09 | review 2026-12-16 | open |
 | the demo video: fork, age the receipt, watch CI fail | 2026-12-09 | review 2026-12-16 | open |
+| the graveyard stands unopened: its first stone must be this repo's own retired artifact; the internal candidate is estate stack code and the license boundary forbids publishing it here | 2026-12-09 | review 2026-12-16 | open |
