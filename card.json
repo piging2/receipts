@@ -1,0 +1,15 @@
+{
+  "org": "piging2",
+  "name": "ledger",
+  "title": "Receipts",
+  "claim": "every number carries a receipt or says pending. the build fails on a stale receipt.",
+  "endpoint": null,
+  "endpoint_state": "pending",
+  "signing_key_fingerprint": null,
+  "signing_key_state": "pending",
+  "conformance_badge_state": "pending",
+  "capabilities": [
+    { "id": "counts.read", "state": "pending" }
+  ],
+  "repo": "https://github.com/piging2/ledger"
+}

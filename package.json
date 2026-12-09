@@ -1,0 +1,17 @@
+{
+  "name": "@piging2/ledger",
+  "version": "0.1.0",
+  "description": "read-only public api where every number carries a receipt or says pending. the readme lints itself.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/counts.test.js",
+    "harness": "npm run build && node dist/harness.js"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "typescript": "5.7.3"
+  }
+}

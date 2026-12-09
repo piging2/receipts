@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/piging2/ledger/schema.json",
+  "title": "Count",
+  "version": "1.0.0",
+  "type": "object",
+  "required": ["id", "value", "unit", "state", "as_of", "receipt_url", "sha256"],
+  "properties": {
+    "id": { "type": "string" },
+    "value": { "type": "number" },
+    "unit": { "type": "string" },
+    "canonical_value": { "type": ["number", "null"] },
+    "state": { "enum": ["verified", "pending"] },
+    "as_of": { "type": "string", "format": "date" },
+    "max_age_days": { "type": "integer", "minimum": 0 },
+    "source": { "type": "string" },
+    "source_receipt": { "type": "string" },
+    "receipt_url": { "type": "string", "format": "uri" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  }
+}
