@@ -1,5 +1,5 @@
 {
-  "name": "@piging2/ledger",
+  "name": "@piging2/receipts",
   "version": "0.1.0",
   "description": "read-only public api where every number carries a receipt or says pending. the readme lints itself.",
   "license": "Apache-2.0",

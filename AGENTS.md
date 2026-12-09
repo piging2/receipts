@@ -1,6 +1,6 @@
 # AGENTS.md: the map
 
-what this repo is: the public ledger surface. every number carries a
+what this repo is: the public receipts surface. every number carries a
 receipt or says pending. the build fails on a stale receipt.
 
 ## where things live

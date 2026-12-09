@@ -1,6 +1,6 @@
 {
   "org": "piging2",
-  "name": "ledger",
+  "name": "receipts",
   "title": "Receipts",
   "claim": "every number carries a receipt or says pending. the build fails on a stale receipt.",
   "endpoint": null,
@@ -14,7 +14,7 @@
       "state": "pending"
     }
   ],
-  "repo": "https://github.com/piging2/ledger",
+  "repo": "https://github.com/piging2/receipts",
   "signature": null,
   "signature_state": "pending: cards sign at PING Core until the signing service stands"
 }

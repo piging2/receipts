@@ -8,6 +8,6 @@
   "max_age_days": 0,
   "source": "PING Core G Brain census, 2026-12-09 (the serving registry read against the canonical registry)",
   "source_receipt": "GBRAIN-CENSUS-20261209, receipt 291403ca",
-  "receipt_url": "https://github.com/piging2/ledger/blob/main/receipts/registry-count.json",
+  "receipt_url": "https://github.com/piging2/receipts/blob/main/receipts/registry-count.json",
   "sha256": "0865ef73b3c096f1e9d8acf724e8c915a02fd5577777c5d7e992856913e9cfa0"
 }

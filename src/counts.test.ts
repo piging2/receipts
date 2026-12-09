@@ -21,7 +21,7 @@ const base = {
   source: "PING Core G Brain census, 2026-12-09",
   source_receipt: "GBRAIN-CENSUS-20261209 receipt 291403ca",
   receipt_url:
-    "https://github.com/piging2/ledger/blob/main/receipts/registry-count.json",
+    "https://github.com/piging2/receipts/blob/main/receipts/registry-count.json",
 };
 
 test("a receipt loads when its hash matches its statement", () => {

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/piging2/ledger/schema.json",
+  "$id": "https://github.com/piging2/receipts/schema.json",
   "title": "Count",
   "version": "1.0.0",
   "type": "object",
