@@ -52,14 +52,16 @@ published. wave one is the standard and this repo. the API is wave two.
 ## blanks
 
 a blank is a promise. empty rows stay visible until they are filled.
+a blank can be claimed by a stranger: one claim per name, dated, by
+pull request. claims land in this table, not in an inbox.
 
-| slot | named | state |
-| --- | --- | --- |
-| signed endpoint | 2026-12-09 | blank until convergence |
-| signing key fingerprint | 2026-12-09 | blank, PING Core mints |
-| conformance suite, second language | 2026-12-09 | blank, phase 1 |
-| playground | 2026-12-09 | blank, wave 2 |
-| badge with live state | 2026-12-09 | blank, wave 2 |
+| slot | named | claimed by | claimed on | state |
+| --- | --- | --- | --- | --- |
+| signed endpoint | 2026-12-09 | unclaimed | | blank until convergence |
+| signing key fingerprint | 2026-12-09 | unclaimed | | blank, PING Core mints |
+| conformance suite, second language | 2026-12-09 | unclaimed | | blank, phase 1 |
+| playground | 2026-12-09 | unclaimed | | blank, wave 2 |
+| badge with live state | 2026-12-09 | unclaimed | | blank, wave 2 |
 
 ## license
 

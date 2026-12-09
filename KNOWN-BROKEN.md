@@ -29,3 +29,20 @@ line one is the one that matters.
    wave-identity.log and the landed drafts at
    staging/efficiency-audit-wave1/out/identity/ (PING Core custody).
    state: landed on re-run; the failures stay on this page.
+
+## unfinished, dated
+
+items we owe, each with a date. a date that passes with its item
+still open is a public miss and gets printed as one, here, not
+explained away. where no completion date exists, the review date is
+when this section is re-read and every open row is re-dated in the
+open.
+
+| item | entered | date | state |
+| --- | --- | --- | --- |
+| first daily re-mint lands in receipts/ | 2026-12-09 | due 2026-12-10 | open |
+| registry convergence, 248 serving to 254 canonical | 2026-12-09 | review 2026-12-16 | open |
+| signed endpoint, gated on convergence | 2026-12-09 | review 2026-12-16 | open |
+| conformance suite, its own repo, second language | 2026-12-09 | review 2026-12-16 | open |
+| harness gates H3, H6, H7, H8 and the H4 path leg | 2026-12-09 | review 2026-12-16 | open |
+| the demo video: fork, age the receipt, watch CI fail | 2026-12-09 | review 2026-12-16 | open |

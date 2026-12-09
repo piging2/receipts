@@ -16,7 +16,12 @@ receipt or says pending. the build fails on a stale receipt.
 - schema.json: the count object contract, versioned.
 - card.json: the agent card. endpoint and key are blanks by name.
 - CONFORMANCE.md: the run command and expected output.
-- KNOWN-BROKEN.md: what is broken, line one first.
+- KNOWN-BROKEN.md: what is broken, line one first. its dated
+  section is the unfinished list; a passed date is a public miss.
+- NOT-COMING.md: what we will never build, with reasons. a cave
+  is a dated entry there, never a quiet edit.
+- CONTRADICTIONS.md: where our own numbers disagree with each
+  other, numbered, dated, hashed.
 - harness/GATES.md: H1 to H9, wired or blank, with owners.
 - .github/workflows/ci.yml: build, test, harness. all three fail
   the build.
