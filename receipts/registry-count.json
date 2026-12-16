@@ -4,9 +4,9 @@
   "unit": "registry entries serving",
   "canonical_value": 259,
   "state": "pending",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "max_age_days": 0,
-  "source": "PING Core G Brain census re-read, 2026-12-15 (the serving registry read against the canonical registry)",
+  "source": "PING Core G Brain census re-read, 2026-12-16 (the serving registry read against the canonical registry)",
   "source_receipt": "GBRAIN-CENSUS-20261209, receipt 291403ca",
   "receipt_url": "https://github.com/piging2/receipts/blob/main/receipts/registry-count.json",
   "sha256": "2f875bd7f650e12b02669f18a07b78dc565bfadaf493d7a90831008f4e9c318d"
