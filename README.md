@@ -1,3 +1,11 @@
+<div align="center">
+
+**Every claim carries a receipt, or says pending.**
+
+[pingfyd.com](https://pingfyd.com) · [pingfyd-runtime](https://github.com/ngesk2/pingfyd-runtime) · [Sponsor](https://github.com/sponsors/piging2)
+
+</div>
+
 # Receipts
 
 **our readme fails the build when it lies.**
@@ -73,3 +81,9 @@ not covered by either.
 
 `npm ci && npm run build && npm test && npm run harness`
 CONFORMANCE.md carries the run and the expected output.
+
+## Support the work
+
+We build in the open, and we welcome support so we can keep helping the open source ecosystem. A star or sponsorship goes a long way.
+
+**[Sponsor PingFyd](https://github.com/sponsors/piging2)** · **[pingfyd.com](https://pingfyd.com)**
