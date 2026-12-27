@@ -13,7 +13,7 @@
 every claim in this repo has a receipt or says pending.
 the build fails if a receipt goes stale.
 our own worse number is in the API like everything else: 248 registry
-entries serving against 254 canonical. pending, and named.
+entries serving against 267 canonical. pending, and named.
 (receipt: receipts/registry-count.json)
 
 ## break it
@@ -44,7 +44,7 @@ starts red on purpose.
 | --- | --- | --- |
 | days since our last stale claim | 0 (the registry fork below was caught today) | pending |
 | registry entries serving | 248 | pending |
-| registry entries canonical | 254 | pending |
+| registry entries canonical | 267 | pending |
 | claims caught by outsiders | 0 | verified count of a public record: the issue tracker |
 | outsider tries | 0 | verified count of a public record: the issue tracker |
 
@@ -54,7 +54,7 @@ they are labelled pending everywhere they appear, including here.
 ## the endpoint
 
 pending. no live API is claimed until registry convergence signs one
-truth: 248 serving becomes 254 canonical, with the equivalence proof
+truth: 248 serving becomes 267 canonical, with the equivalence proof
 published. wave one is the standard and this repo. the API is wave two.
 
 ## blanks
