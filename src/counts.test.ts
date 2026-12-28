@@ -5,6 +5,7 @@ import { join } from "node:path";
 import test from "node:test";
 import {
   hashReceipt,
+  inventoryFailure,
   isFresh,
   loadReceipt,
   type CountReceipt,
@@ -45,4 +46,14 @@ test("freshness: a daily count is fresh on its as_of day and stale one day later
   const r = { ...base, sha256: "" } as CountReceipt;
   assert.equal(isFresh(r, new Date("2026-12-09T12:00:00Z")), true);
   assert.equal(isFresh(r, new Date("2026-12-10T12:00:00Z")), false);
+});
+
+test("freshness: a future as_of is not fresh (negative age fails the lower bound)", () => {
+  const r = { ...base, sha256: "" } as CountReceipt;
+  assert.equal(isFresh(r, new Date("2026-12-08T12:00:00Z")), false);
+});
+
+test("inventory: an empty receipts directory fails, one receipt passes", () => {
+  assert.match(inventoryFailure([]) ?? "", /minimum is 1/);
+  assert.equal(inventoryFailure(["registry-count.json"]), null);
 });
