@@ -22,7 +22,7 @@
       "quantity": "canonical",
       "value": 267,
       "as_of": "2026-12-28",
-      "source": "PING Core canonical registry of record, read 2026-12-27 MST (2026-12-28 UTC, the mint date this receipt carries; repo presence audit grade)"
+      "source": "PING Core canonical registry of record, 267, graded 2026-12-27; carried forward at this daily re-mint pending the live registry read feed"
     }
   ]
 }
