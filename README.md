@@ -48,7 +48,7 @@ starts red on purpose.
 | claims caught by outsiders | 0 | verified count of a public record: the issue tracker |
 | outsider tries | 0 | verified count of a public record: the issue tracker |
 
-the figures 248 and 254 are paste figures until capture verifies them.
+the figures 248 and 267 are paste figures until capture verifies them.
 they are labelled pending everywhere they appear, including here.
 
 ## the endpoint
