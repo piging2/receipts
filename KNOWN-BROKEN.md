@@ -3,7 +3,8 @@
 line one is the one that matters.
 
 1. **the registry fork.** the serving registry answers 248 entries
-   against 254 canonical, and the social namespace is absent from the
+   against 267 canonical (re-read 2026-12-27; the census cited
+   below read 254 on 2026-12-09), and the social namespace is absent from the
    serving copy. a signed endpoint that signs the wrong copy is worse
    than no endpoint, so nothing signs until it is one truth.
    evidence: receipts/registry-count.json (PING Core G Brain census,
@@ -41,7 +42,7 @@ open.
 | item | entered | date | state |
 | --- | --- | --- | --- |
 | first daily re-mint lands in receipts/ | 2026-12-09 | due 2026-12-10 | open |
-| registry convergence, 248 serving to 254 canonical | 2026-12-09 | review 2026-12-16 | open |
+| registry convergence, 248 serving to 267 canonical | 2026-12-09 | review 2026-12-16 | open |
 | signed endpoint, gated on convergence | 2026-12-09 | review 2026-12-16 | open |
 | conformance suite, its own repo, second language | 2026-12-09 | review 2026-12-16 | open |
 | harness gates H3, H6, H7, H8 and the H4 path leg | 2026-12-09 | review 2026-12-16 | open |
