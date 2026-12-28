@@ -6,8 +6,23 @@
   "state": "pending",
   "as_of": "2026-12-27",
   "max_age_days": 0,
-  "source": "PING Core canonical registry of record, read 2026-12-27 (repo presence audit grade). The serving figure remains the 2026-12-17 census read and stays pending re-verification.",
+  "source": "Two observations, split by source and capture date in the observations field: serving read 2026-12-17, canonical read 2026-12-27.",
   "source_receipt": "GBRAIN-CENSUS-20261209, receipt 291403ca",
   "receipt_url": "https://github.com/piging2/receipts/blob/main/receipts/registry-count.json",
-  "sha256": "2f875bd7f650e12b02669f18a07b78dc565bfadaf493d7a90831008f4e9c318d"
+  "sha256": "87a155691f7e24aa84f22fa7546eefa9e2ef8fdc023794f376038972f0f65271",
+  "observations": [
+    {
+      "quantity": "serving",
+      "value": 248,
+      "as_of": "2026-12-17",
+      "source": "PING Core G Brain census re-read, 2026-12-17 (the serving registry read against the canonical registry)",
+      "source_receipt": "GBRAIN-CENSUS-20261209, receipt 291403ca"
+    },
+    {
+      "quantity": "canonical",
+      "value": 267,
+      "as_of": "2026-12-27",
+      "source": "PING Core canonical registry of record, read 2026-12-27 (repo presence audit grade)"
+    }
+  ]
 }
