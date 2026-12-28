@@ -4,7 +4,7 @@
   "unit": "registry entries serving",
   "canonical_value": 267,
   "state": "pending",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "max_age_days": 0,
   "source": "Two observations, split by source and capture date in the observations field: serving read 2026-12-17, canonical read 2026-12-27.",
   "source_receipt": "GBRAIN-CENSUS-20261209, receipt 291403ca",
@@ -21,8 +21,8 @@
     {
       "quantity": "canonical",
       "value": 267,
-      "as_of": "2026-12-27",
-      "source": "PING Core canonical registry of record, read 2026-12-27 (repo presence audit grade)"
+      "as_of": "2026-12-28",
+      "source": "PING Core canonical registry of record, read 2026-12-27 MST (2026-12-28 UTC, the mint date this receipt carries; repo presence audit grade)"
     }
   ]
 }
