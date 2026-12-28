@@ -51,5 +51,18 @@ export function ageInDays(r: CountReceipt, now: Date): number {
 }
 
 export function isFresh(r: CountReceipt, now: Date): boolean {
-  return ageInDays(r, now) <= r.max_age_days;
+  const age = ageInDays(r, now);
+  return age >= 0 && age <= r.max_age_days;
+}
+
+// H1 inventory floor: an empty receipts directory proves nothing and
+// must fail, never pass. The floor is a named constant so a future
+// larger inventory raises it in the open.
+export const MIN_RECEIPTS = 1;
+
+export function inventoryFailure(files: string[]): string | null {
+  if (files.length < MIN_RECEIPTS) {
+    return `H1 inventory: ${files.length} receipt files, minimum is ${MIN_RECEIPTS}; an empty inventory passes nothing`;
+  }
+  return null;
 }
