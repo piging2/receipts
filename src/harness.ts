@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { isFresh, loadReceipt, type CountReceipt } from "./counts.js";
+import { inventoryFailure, isFresh, loadReceipt, type CountReceipt } from "./counts.js";
 
 // H1: every receipt carries a source, a receipt URL, and an as_of inside
 // its own freshness window. A stale receipt fails the build.
@@ -15,8 +15,10 @@ const root = process.cwd();
 const failures: string[] = [];
 
 const receiptsDir = join(root, "receipts");
-for (const file of readdirSync(receiptsDir)) {
-  if (!file.endsWith(".json")) continue;
+const receiptFiles = readdirSync(receiptsDir).filter((f) => f.endsWith(".json"));
+const inv = inventoryFailure(receiptFiles);
+if (inv) failures.push(inv);
+for (const file of receiptFiles) {
   let r: CountReceipt;
   try {
     r = loadReceipt(join(receiptsDir, file));
